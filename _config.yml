@@ -27,7 +27,8 @@ profiles:
 
 # PGP public key: export it (e.g. Proton Mail → Settings → Encryption and keys → Export public key),
 # save it as assets/pgp.asc and uncomment the line below. It is then linked in the footer and in security.txt.
-# pgp_key: assets/pgp.asc
+pgp_key: assets/pgp.asc
+pgp_fingerprint: 0160 D5A2 1395 D474 B532  1BDF 1F87 39BF A7EB 4A67
 
 include: ['.well-known']
 exclude: ['README.md', 'LICENSE.txt', 'vendor', 'Gemfile', 'Gemfile.lock']

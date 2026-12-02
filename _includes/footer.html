@@ -10,6 +10,6 @@
       <a href="https://x.com/{{ site.twitter_username }}" target="_blank" rel="noopener" aria-label="X">{% include icon.html name="x" %}</a>
     </div>
   </div>
-  <div class="container footer-bottom"><p class="muted">&copy; {{ site.time | date: "%Y" }} {{ site.username }}{% if site.pgp_key %} · <a class="footer-pgp" href="{{ '/' | append: site.pgp_key | relative_url }}">PGP key</a>{% endif %} · <a class="footer-pgp" href="{{ '/.well-known/security.txt' | relative_url }}">security.txt</a></p></div>
+  <div class="container footer-bottom"><p class="muted">&copy; {{ site.time | date: "%Y" }} {{ site.username }}{% if site.pgp_key %} · <a class="footer-pgp" href="{{ '/' | append: site.pgp_key | relative_url }}" title="Fingerprint: {{ site.pgp_fingerprint }}">PGP key</a>{% endif %} · <a class="footer-pgp" href="{{ '/.well-known/security.txt' | relative_url }}">security.txt</a></p></div>
 </footer>
 <script src="{{ '/assets/js/main.js' | relative_url }}"></script>

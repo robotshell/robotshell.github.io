@@ -217,6 +217,17 @@ strong { color: var(--text); font-weight: 600; }
 .cert-logo { height: 30px; display: flex; align-items: center; margin-bottom: 16px; }
 .cert-logo img { max-height: 22px; max-width: 110px; width: auto; object-fit: contain; }
 .cert-card:hover { border-color: #34404f; }
+.cert-more { margin-top: 28px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.cert-more summary {
+  display: flex; align-items: center; gap: 12px; padding: 16px 22px;
+  cursor: pointer; list-style: none; font-weight: 600;
+}
+.cert-more summary::-webkit-details-marker { display: none; }
+.cert-more summary:hover { color: var(--accent); }
+.cert-count { font-family: var(--mono); font-size: .75rem; font-weight: 400; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); }
+.cert-chevron { margin-left: auto; color: var(--muted); transition: transform .2s; }
+.cert-more[open] .cert-chevron { transform: rotate(180deg); }
+.cert-more .cert-list { margin: 0; padding: 0 22px 10px; border-top: 1px solid var(--border); }
 .cert-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 32px; margin-top: 32px; }
 .cert-list li {
   display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
@@ -318,3 +329,14 @@ strong { color: var(--text); font-weight: 600; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* 404 */
+.notfound { min-height: calc(100vh - 64px - 200px); display: flex; align-items: center; }
+.notfound h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+.terminal {
+  font-family: var(--mono); font-size: .9rem; line-height: 1.7; color: var(--text);
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 18px 22px; margin: 0 0 32px; overflow-x: auto; max-width: 720px;
+}
+.t-prompt { color: var(--accent); }
+.t-muted { color: var(--muted); }

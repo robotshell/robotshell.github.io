@@ -1,0 +1,30 @@
+---
+layout: null
+permalink: /404.html
+---
+<!DOCTYPE html>
+<html lang="en">
+{% include head.html %}
+<body>
+  {% include header.html %}
+  <main>
+    <section class="hero notfound">
+      <div class="container">
+        <p class="section-kicker">HTTP/1.1 404 Not Found</p>
+        <pre class="terminal" aria-hidden="true"><span class="t-prompt">~$</span> curl -I {{ site.url }}<span id="nf-path"></span>
+HTTP/1.1 404 Not Found
+<span class="t-prompt">~$</span> ffuf -w wordlist.txt -u {{ site.url }}/FUZZ
+<span class="t-muted">[Status: 404] nothing to see here... this time.</span></pre>
+        <h1>Page not found</h1>
+        <p class="hero-lead">Nice try — but this path doesn't exist. No juicy endpoints here.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="{{ '/' | relative_url }}">Back to home</a>
+          <a class="btn" href="mailto:{{ site.email }}">{% include icon.html name="mail" %} Report a broken link</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  {% include footer.html %}
+  <script>document.getElementById('nf-path').textContent = location.pathname;</script>
+</body>
+</html>

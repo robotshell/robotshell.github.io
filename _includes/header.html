@@ -1,16 +1,16 @@
 <header class="nav" id="top">
   <div class="container nav-inner">
-    <a class="brand" href="#top"><span class="brand-prompt">~$</span> {{ site.username | downcase }}</a>
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-prompt">~$</span> {{ site.username | downcase }}</a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">{% include icon.html name="menu" %}</button>
     <nav class="nav-links" id="nav-links">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#bugbounty">Bug Bounty</a>
-      <a href="#awards">Awards</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#tools">Tools</a>
-      <a href="#talks">Talks</a>
-      <a href="#research">Research</a>
+      <a href="{{ '/' | relative_url }}#about">About</a>
+      <a href="{{ '/' | relative_url }}#experience">Experience</a>
+      <a href="{{ '/' | relative_url }}#bugbounty">Bug Bounty</a>
+      <a href="{{ '/' | relative_url }}#awards">Awards</a>
+      <a href="{{ '/' | relative_url }}#certifications">Certifications</a>
+      <a href="{{ '/' | relative_url }}#tools">Tools</a>
+      <a href="{{ '/' | relative_url }}#talks">Talks</a>
+      <a href="{{ '/' | relative_url }}#research">Research</a>
       <a class="nav-cta" href="mailto:{{ site.email }}">Contact</a>
     </nav>
   </div>

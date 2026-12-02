@@ -13,13 +13,19 @@
       </article>
       {% endif %}{% endfor %}
     </div>
+    {%- assign other_certs = site.data.certifications | where_exp: "c", "c.featured != true" -%}
+    {% if other_certs.size > 0 %}
+    <details class="cert-more">
+      <summary><span>Other certifications</span><span class="cert-count">{{ other_certs.size }}</span><svg class="ico cert-chevron" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg></summary>
     <ul class="cert-list">
-      {% for c in site.data.certifications %}{% unless c.featured %}
+      {% for c in other_certs %}
       <li>
         {% if c.url %}<a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %}
         <em>{{ c.issuer }}</em>
       </li>
-      {% endunless %}{% endfor %}
+      {% endfor %}
     </ul>
+    </details>
+    {% endif %}
   </div>
 </section>
