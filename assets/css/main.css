@@ -121,7 +121,7 @@ strong { color: var(--text); font-weight: 600; }
   display: flex; justify-content: space-between; gap: 16px;
   padding: 11px 0; border-top: 1px solid var(--border); font-size: .92rem;
 }
-.hero-badges li span { font-family: var(--mono); font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding-top: 2px; }
+.hero-badges li span { white-space: nowrap; font-family: var(--mono); font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding-top: 2px; }
 .hero-badges li { text-align: right; }
 
 .stats {
@@ -207,6 +207,8 @@ strong { color: var(--text); font-weight: 600; }
 .cert-card h3 { font-size: 1rem; }
 .cert-card .text-link { margin-top: auto; padding-top: 14px; }
 .cert-card .cert-icon { color: var(--accent); }
+.cert-logo { height: 42px; display: flex; align-items: center; margin-bottom: 18px; }
+.cert-logo img { max-height: 34px; max-width: 150px; width: auto; object-fit: contain; }
 .cert-card:hover { border-color: #34404f; }
 .cert-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 32px; margin-top: 32px; }
 .cert-list li {

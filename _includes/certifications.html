@@ -5,7 +5,7 @@
     <div class="cert-featured">
       {% for c in site.data.certifications %}{% if c.featured %}
       <article class="card cert-card">
-        <div class="cert-icon">{% include icon.html name="shield" %}</div>
+        {% if c.logo %}<div class="cert-logo"><img src="{{ '/assets/img/' | append: c.logo | relative_url }}" alt="{{ c.issuer }} logo" loading="lazy"></div>{% else %}<div class="cert-icon">{% include icon.html name="shield" %}</div>{% endif %}
         <p class="card-meta">{{ c.issuer }}</p>
         <h3>{{ c.name }}</h3>
         {% if c.credential_id %}<p class="mono">Credential ID: {{ c.credential_id }}</p>{% endif %}
