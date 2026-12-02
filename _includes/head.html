@@ -10,9 +10,36 @@
   <meta property="og:title" content="{{ site.title }}">
   <meta property="og:description" content="{{ site.description }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-  <meta property="og:image" content="{{ site.url }}/assets/img/avatar.jpg">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:site_name" content="{{ site.username }}">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="{{ site.url }}/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.username }} — {{ site.user_title }}">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@{{ site.twitter_username }}">
+  <meta name="twitter:creator" content="@{{ site.twitter_username }}">
+  <meta name="twitter:title" content="{{ site.title }}">
+  <meta name="twitter:description" content="{{ site.description }}">
+  <meta name="twitter:image" content="{{ site.url }}/assets/img/og-image.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "{{ site.username }}",
+    "alternateName": "{{ site.github_username }}",
+    "url": "{{ site.url }}",
+    "image": "{{ site.url }}/assets/img/avatar.jpg",
+    "jobTitle": "Penetration Tester & Bug Bounty Hunter",
+    "description": {{ site.description | jsonify }},
+    "email": "mailto:{{ site.email }}",
+    "knowsAbout": ["Penetration Testing", "Web Application Security", "Bug Bounty", "Offensive Security", "Vulnerability Research", "Red Team"],
+    "hasCredential": [{% for c in site.data.certifications %}{% if c.featured %}{% unless forloop.first %},{% endunless %}
+      {"@type": "EducationalOccupationalCredential", "name": {{ c.name | jsonify }}, "recognizedBy": {"@type": "Organization", "name": {{ c.issuer | jsonify }}}}{% endif %}{% endfor %}
+    ],
+    "sameAs": {{ site.profiles | jsonify }}
+  }
+  </script>
   <link rel="icon" type="image/x-icon" href="{{ '/assets/img/favicon.ico' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

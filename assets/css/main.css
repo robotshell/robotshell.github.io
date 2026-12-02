@@ -179,6 +179,12 @@ strong { color: var(--text); font-weight: 600; }
 .bb-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .bb-head h3 { font-size: 1.5rem; margin: 0; }
 .bb-card .card-meta { margin-top: 6px; }
+.bb-intro { margin: -24px 0 32px; color: var(--muted); font-size: 1.05rem; }
+.bb-intro strong { color: var(--accent); }
+.bb-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 10px; margin-top: 18px; }
+.bb-stat { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+.bb-stat strong { display: block; font-size: 1.6rem; font-weight: 700; line-height: 1.1; color: var(--text); }
+.bb-stat span { display: block; margin-top: 4px; font-size: .78rem; color: var(--muted); line-height: 1.3; }
 .bb-list { margin-top: 18px; }
 .bb-list li { position: relative; padding: 8px 0 8px 22px; border-top: 1px solid var(--border); color: var(--text); font-size: .95rem; }
 .bb-list li::before { content: "▸"; position: absolute; left: 2px; color: var(--accent); }
@@ -273,6 +279,8 @@ strong { color: var(--text); font-weight: 600; }
   transition: color .15s, border-color .15s;
 }
 .footer-links a:hover { color: var(--accent); border-color: var(--accent); }
+.footer-pgp { text-decoration: underline; text-underline-offset: 3px; }
+.footer-pgp:hover { color: var(--accent); }
 .footer-bottom { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); font-size: .85rem; }
 
 /* ---------- Responsive ---------- */

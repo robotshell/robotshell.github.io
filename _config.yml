@@ -17,8 +17,17 @@ email: robotshelld@protonmail.com
 twitter_username: robotshelld
 github_username: robotshell
 
-# Google-analytics
-google-analytics:
-  id: ""
+# Profiles (used for structured data / sameAs)
+profiles:
+  - https://github.com/robotshell
+  - https://x.com/robotshelld
+  - https://hackerone.com/robotshelld
+  - https://www.openbugbounty.org/researchers/Robotshell/
+  - https://acropolis.synack.com/inductees/robotshell
 
-exclude: ['README.md', 'LICENSE.txt', 'particle.jpg', 'vendor', 'Gemfile', 'Gemfile.lock']
+# PGP public key: export it (e.g. Proton Mail → Settings → Encryption and keys → Export public key),
+# save it as assets/pgp.asc and uncomment the line below. It is then linked in the footer and in security.txt.
+# pgp_key: assets/pgp.asc
+
+include: ['.well-known']
+exclude: ['README.md', 'LICENSE.txt', 'vendor', 'Gemfile', 'Gemfile.lock']

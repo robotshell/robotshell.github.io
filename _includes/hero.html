@@ -1,3 +1,4 @@
+{%- assign bb_total = 0 -%}{%- for p in site.data.bugbounty -%}{%- assign bb_total = bb_total | plus: p.reported -%}{%- endfor -%}
 <section class="hero">
   <div class="container hero-inner">
     <div class="hero-text">
@@ -21,8 +22,9 @@
   </div>
   <div class="container stats">
     <div class="stat"><strong>7+</strong><span>Years of experience</span></div>
+    <div class="stat"><strong>{{ bb_total }}+</strong><span>Vulnerabilities reported</span></div>
     <div class="stat"><strong>{{ site.data.certifications | size }}</strong><span>Certifications</span></div>
     <div class="stat"><strong>{{ site.data.talks | size }}</strong><span>Talks</span></div>
-    <div class="stat"><strong>{{ site.data.tools | size }}</strong><span>Open-source tools</span></div>
+
   </div>
 </section>

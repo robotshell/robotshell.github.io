@@ -1,8 +1,14 @@
+# reported: number counted in the "vulnerabilities reported" total (hero + section intro)
+# stats: big numbers shown on each card
 - platform: Synack
   program: Synack Red Team (SRT)
   status: Active
   url: https://acropolis.synack.com/inductees/robotshell
   link_label: View Acropolis profile
+  reported: 25
+  stats:
+    - value: 25
+      label: Accepted vulnerabilities
   highlights:
     - Acropolis Inductee · Class of 2026
     - 15for15 award (October 2026)
@@ -11,12 +17,22 @@
   status: Active
   url: https://hackerone.com/robotshelld
   link_label: View HackerOne profile
-  highlights:
-    - Vulnerability research and responsible disclosure
+  reported: 14
+  stats:
+    - value: 14
+      label: Vulnerabilities found
+    - value: 8
+      label: Credits
 - platform: Open Bug Bounty
   program: Coordinated vulnerability disclosure
   status: Active
   url: https://www.openbugbounty.org/researchers/Robotshell/
   link_label: View Open Bug Bounty profile
-  highlights:
-    - Responsible disclosure of web vulnerabilities
+  reported: 186
+  stats:
+    - value: 186
+      label: Total reports
+    - value: 75
+      label: Patched
+    - value: 3
+      label: On VIP sites

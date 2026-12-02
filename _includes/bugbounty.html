@@ -1,7 +1,9 @@
+{%- assign bb_total = 0 -%}{%- for p in site.data.bugbounty -%}{%- assign bb_total = bb_total | plus: p.reported -%}{%- endfor -%}
 <section id="bugbounty" class="section">
   <div class="container">
     <p class="section-kicker">03 · Bug Bounty</p>
     <h2 class="section-title">Bug bounty platforms</h2>
+    <p class="bb-intro"><strong>{{ bb_total }}+</strong> vulnerabilities reported across {{ site.data.bugbounty | size }} platforms.</p>
     <div class="bb-grid">
       {% for p in site.data.bugbounty %}
       <article class="card bb-card">
@@ -10,9 +12,10 @@
           <span class="pill pill-live">{{ p.status }}</span>
         </div>
         <p class="card-meta">{{ p.program }}</p>
-        <ul class="bb-list">
+        {% if p.stats %}<div class="bb-stats">{% for s in p.stats %}<div class="bb-stat"><strong>{{ s.value }}</strong><span>{{ s.label }}</span></div>{% endfor %}</div>{% endif %}
+        {% if p.highlights %}<ul class="bb-list">
           {% for h in p.highlights %}<li>{{ h }}</li>{% endfor %}
-        </ul>
+        </ul>{% endif %}
         {% if p.url and p.url != "" %}<a class="text-link" href="{{ p.url }}" target="_blank" rel="noopener">{{ p.link_label }} {% include icon.html name="arrow" %}</a>{% endif %}
       </article>
       {% endfor %}
