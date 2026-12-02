@@ -1,8 +1,16 @@
 <footer class="footer">
-    <p>&copy; {{site.username}}</p>
-    <p>Build with Jekyll and <span class="love">❤</span> by <a href="https://github.com/nrandecker">Nathan Randecker</a></p>
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-title">Let's talk security.</p>
+      <p class="muted">Pentesting, research collaboration, talks or training — drop me a line.</p>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:{{ site.email }}" aria-label="Email">{% include icon.html name="mail" %}</a>
+      <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener" aria-label="GitHub">{% include icon.html name="github" %}</a>
+      <a href="https://x.com/{{ site.twitter_username }}" target="_blank" rel="noopener" aria-label="X">{% include icon.html name="x" %}</a>
+    </div>
+  </div>
+  <div class="container footer-bottom"><p class="muted">&copy; {{ site.time | date: "%Y" }} {{ site.username }}</p></div>
 </footer>
-<script src="//cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-<script src="{{ "/assets/js/sweet-scroll.min.js" | prepend: site.baseurl }}"></script>
-<script src="{{ "/assets/js/main.js" | prepend: site.baseurl }}"></script>
+<script src="{{ '/assets/js/main.js' | relative_url }}"></script>
 {% include google-analytics.html %}

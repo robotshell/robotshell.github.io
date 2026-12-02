@@ -1,24 +1,17 @@
-<div id="particles-js">
-  <div class="header">
-    <img src="/assets/img/avatar.jpg" alt="Logo" class="logo">
-      <h1>
-        <span class="site-title">{{site.username}}</span>
-        <span class="site-description">{{site.user_title}}</span>
-      </h1>
-      <div class="header-icons">
-        <a aria-label="Send email" href="mailto:robotshelld@protonmail.com"><i class="icon fa fa-envelope"></i></a>
-        <a aria-label="My Twitter" target="https://x.com/robotshelld" href="https://x.com/robotshelld"><i class="icon fa fa-twitter" aria-hidden="true"></i></a>
-        <a aria-label="My Github" target="https://github.com/robotshell" href="https://github.com/robotshell"><i class="icon fa fa-github-alt" aria-hidden="true"></i></a>
-      </div>
-      <div class="header-links">
-        <a class="link" href="#about" data-scroll>About Me</a>
-        <a class="link" href="#projects" data-scroll>Tools</a>
-        <a class="link" href="#conferences" data-scroll>Conferences</a>
-        <a class="link" href="#certifications" data-scroll>Certifications</a>
-        <a class="link" href="#awards" data-scroll>Awards</a>
-        <a class="link" href="#contributions" data-scroll>Contributions</a>
-      </div>
+<header class="nav" id="top">
+  <div class="container nav-inner">
+    <a class="brand" href="#top"><span class="brand-prompt">~$</span> {{ site.username | downcase }}</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">{% include icon.html name="menu" %}</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#bugbounty">Bug Bounty</a>
+      <a href="#awards">Awards</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#tools">Tools</a>
+      <a href="#talks">Talks</a>
+      <a href="#research">Research</a>
+      <a class="nav-cta" href="mailto:{{ site.email }}">Contact</a>
+    </nav>
   </div>
-  <a class="down" href="#about" data-scroll><i class="icon fa fa-chevron-down" aria-hidden="true"></i></a>
-  <a class="down" href="#contributions" data-scroll><i class="icon fa fa-chevron-down" aria-hidden="true"></i></a>
-</div>
+</header>

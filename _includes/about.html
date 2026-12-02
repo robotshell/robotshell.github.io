@@ -1,5 +1,15 @@
- <div class="user-details">
-  <h1> About me </h1>
-  <p> {{site.user_description}} </p>
-</div>
-
+<section id="about" class="section">
+  <div class="container about-grid">
+    <div>
+      <p class="section-kicker">01 · About</p>
+      <h2 class="section-title">Offensive security, end to end</h2>
+      <p class="about-text">{{ site.user_description }}</p>
+    </div>
+    <ul class="focus-list">
+      <li><strong>Web application pentesting</strong><span>Authentication, access control, injection, business logic</span></li>
+      <li><strong>Bug bounty</strong><span>Synack Red Team, HackerOne &amp; Open Bug Bounty</span></li>
+      <li><strong>Recon &amp; automation</strong><span>Custom tooling, Nuclei templates, attack-surface mapping</span></li>
+      <li><strong>Teaching &amp; speaking</strong><span>Cybersecurity specialization courses and conferences</span></li>
+    </ul>
+  </div>
+</section>

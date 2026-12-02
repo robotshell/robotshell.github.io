@@ -1,0 +1,20 @@
+<section id="talks" class="section section-alt">
+  <div class="container">
+    <p class="section-kicker">07 · Talks</p>
+    <h2 class="section-title">Conferences &amp; talks</h2>
+    <div class="talks-list">
+      {% for t in site.data.talks %}
+      <article class="talk">
+        <div class="talk-year">{{ t.year }}</div>
+        <img class="talk-thumb" src="{{ '/assets/img/' | append: t.image | relative_url }}" alt="{{ t.event }}" loading="lazy">
+        <div class="talk-body">
+          <p class="card-meta">{{ t.event }}{% if t.award %} · <span class="award-chip">{{ t.award }}</span>{% endif %}</p>
+          <h3>{{ t.title }}</h3>
+          <p>{{ t.description }}</p>
+          {% if t.url %}<a class="text-link" href="{{ t.url }}" target="_blank" rel="noopener">More info {% include icon.html name="arrow" %}</a>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,15 +1,17 @@
- <div class="user-details">
-  <h1> Awards </h1>
-</div>
-<div class="user auxiliar">
-    <div class="tech">
-     <img src="/assets/img/insignia.png" alt="Logo" class="insignia">
-      <h2 class="titulo_award">Best speaker IAAC-CON 1º Edición</h2>
-      <p>Best IAAC-CON 1st Edition speaker with: Nuclei - Fast and Customizable Vulnerability Scanner</p>
+<section id="awards" class="section">
+  <div class="container">
+    <p class="section-kicker">04 · Awards</p>
+    <h2 class="section-title">Recognition</h2>
+    <div class="awards-grid">
+      {% for a in site.data.awards %}
+      <article class="card award{% if a.highlight %} award-highlight{% endif %}">
+        <div class="award-icon">{% include icon.html name="trophy" %}</div>
+        <p class="card-meta">{{ a.org }} · {{ a.date }}</p>
+        <h3>{{ a.title }}</h3>
+        <p>{{ a.description }}</p>
+        {% if a.url %}<a class="text-link" href="{{ a.url }}" target="_blank" rel="noopener">{{ a.link_label | default: "View" }} {% include icon.html name="arrow" %}</a>{% endif %}
+      </article>
+      {% endfor %}
     </div>
-    <div class="tech">
-     <img src="/assets/img/insignia.png" alt="Logo" class="insignia">
-      <h2 class="titulo_award">Best speaker IAAC-CON 2º Edición</h2>
-      <p>Best IAAC-CON 2st Edition speaker with: Flipper Zero: Unleashing its power</p>
-    </div>
-</div>
+  </div>
+</section>

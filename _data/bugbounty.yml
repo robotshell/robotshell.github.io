@@ -1,0 +1,22 @@
+- platform: Synack
+  program: Synack Red Team (SRT)
+  status: Active
+  url: https://acropolis.synack.com/inductees/robotshell
+  link_label: View Acropolis profile
+  highlights:
+    - Acropolis Inductee · Class of 2026
+    - 15for15 award ×2 (June & October 2026)
+- platform: HackerOne
+  program: Bug bounty programs
+  status: Active
+  url: https://hackerone.com/robotshelld
+  link_label: View HackerOne profile
+  highlights:
+    - Vulnerability research and responsible disclosure
+- platform: Open Bug Bounty
+  program: Coordinated vulnerability disclosure
+  status: Active
+  url: https://www.openbugbounty.org/researchers/Robotshell/
+  link_label: View Open Bug Bounty profile
+  highlights:
+    - Responsible disclosure of web vulnerabilities

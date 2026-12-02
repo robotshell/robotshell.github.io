@@ -1,0 +1,33 @@
+# featured: true → shown larger at the top
+- name: Certified Penetration Testing Professional v2 (CPENT)
+  issuer: EC-Council
+  credential_id: ECC1085639724
+  featured: true
+- name: OffSec Web Expert (OSWE)
+  issuer: OffSec
+  url: https://www.credential.net/9de3e507-1564-4f15-9996-f198ddeec6d0
+  featured: true
+- name: Web Application Penetration Tester eXtreme (eWPTXv2)
+  issuer: INE / eLearnSecurity
+  url: https://verified.elearnsecurity.com/certificates/98b3f0fa-14c0-4337-9ce1-8dde8589096f
+  featured: true
+- name: Certified Professional Penetration Tester (eCPPT)
+  issuer: INE / eLearnSecurity
+  url: https://certs.ine.com/3535850a-59c8-434e-9a0c-d594e670d751
+  featured: true
+- name: Sophos Certified Architect
+  issuer: Sophos
+- name: Sophos Certified Engineer
+  issuer: Sophos
+- name: Bitdefender Certified Technical Specialist
+  issuer: Bitdefender
+- name: Worry-Free Detection and Response (XDR) Technical Certificate
+  issuer: Trend Micro
+- name: SealPath Advanced Technical Certification
+  issuer: SealPath
+- name: SealPath Pre-Sales Certification
+  issuer: SealPath
+- name: Cyber Security Foundation Professional Certificate (CSFPC)
+  issuer: CertiProf
+- name: Foundations of Operationalizing MITRE ATT&CK
+  issuer: AttackIQ Academy

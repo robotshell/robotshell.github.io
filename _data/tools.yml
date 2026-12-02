@@ -1,0 +1,30 @@
+- name: Konfusio
+  image: konfusio.png
+  url: https://github.com/robotshell/konfusio
+  tags: [Supply chain, Bug Bounty]
+  description: Multi-ecosystem Dependency Confusion hunting tool. Crawls targets, discovers dependency manifests, extracts real package names and checks the right public registry for each ecosystem to highlight realistic Dependency Confusion risks.
+- name: FileAnalyzer
+  image: fileanalyzer.jpg
+  url: https://github.com/robotshell/FileAnalyzer
+  tags: [Recon, Data leaks]
+  description: Downloads PDF, DOCX, XLSX or PPTX documents from public or private URLs, extracts their content and detects sensitive information with keywords and security regex patterns.
+- name: MagicRecon
+  image: magicrecon.png
+  url: https://github.com/robotshell/magicRecon
+  tags: [Recon, Automation]
+  description: Shell script that maximizes the recon and data collection process against a target, finds common vulnerabilities and stores results in an organized way in several formats.
+- name: cubeSpraying
+  image: cubeSpraying.png
+  url: https://github.com/robotshell/cubeSpraying
+  tags: [Password spraying]
+  description: Performs password spraying attacks against Roundcube Webmail deployments.
+- name: DorkScraper
+  image: dorkscraper.png
+  url: https://github.com/robotshell/dorkSraper
+  tags: [OSINT, Python]
+  description: Python tool that extracts every URL returned by a Google Dork.
+- name: RobotScraper
+  image: robotscraper.png
+  url: https://github.com/robotshell/robotScraper
+  tags: [Recon, Python]
+  description: Python tool that checks every path listed in robots.txt and reports the HTTP status code each one returns.

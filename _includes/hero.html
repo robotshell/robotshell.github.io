@@ -1,0 +1,29 @@
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <h1>{{ site.username }}</h1>
+      <p class="hero-title">{{ site.user_title }}</p>
+      <p class="hero-lead">{{ site.user_tagline }}</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:{{ site.email }}">{% include icon.html name="mail" %} Get in touch</a>
+        <a class="btn" href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">{% include icon.html name="github" %} GitHub</a>
+        <a class="btn" href="https://x.com/{{ site.twitter_username }}" target="_blank" rel="noopener">{% include icon.html name="x" %} @{{ site.twitter_username }}</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="{{ '/assets/img/avatar.jpg' | relative_url }}" alt="{{ site.username }}" class="avatar" width="160" height="160">
+      <ul class="hero-badges">
+        <li><span>Experience</span>7+ years in cybersecurity</li>
+        <li><span>Certs</span>CPENT · OSWE · eWPTX · eCPPT</li>
+        <li><span>CVE</span>CVE-2022-45269</li>
+        <li><span>Speaker</span>Ekoparty · Bitup · IAAC-CON</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container stats">
+    <div class="stat"><strong>7+</strong><span>Years of experience</span></div>
+    <div class="stat"><strong>{{ site.data.certifications | size }}</strong><span>Certifications</span></div>
+    <div class="stat"><strong>{{ site.data.talks | size }}</strong><span>Talks</span></div>
+    <div class="stat"><strong>{{ site.data.tools | size }}</strong><span>Open-source tools</span></div>
+  </div>
+</section>

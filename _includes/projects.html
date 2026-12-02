@@ -1,64 +1,18 @@
-<div class="user-details">
-  <h1> Tools </h1>
-</div>
-<div class="user-projects">
-  <div class="images-right">
-    <img alt="konfusio" style="margin-top: 45px" src="{{ "/assets/img/konfusio.png" | prepend: site.baseurl }}"/>
+<section id="tools" class="section">
+  <div class="container">
+    <p class="section-kicker">06 · Tools</p>
+    <h2 class="section-title">Open-source tooling</h2>
+    <div class="tools-grid">
+      {% for t in site.data.tools %}
+      <a class="card tool-card" href="{{ t.url }}" target="_blank" rel="noopener">
+        <div class="tool-thumb"><img src="{{ '/assets/img/' | append: t.image | relative_url }}" alt="{{ t.name }}" loading="lazy"></div>
+        <div class="tool-body">
+          <h3>{{ t.name }} {% include icon.html name="arrow" %}</h3>
+          <p>{{ t.description }}</p>
+          <div class="tags">{% for tag in t.tags %}<span class="tag">{{ tag }}</span>{% endfor %}</div>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
   </div>
-  <div class="contents">
-    <h3> Konfusio </h3>
-    <p>Konfusio is a multi-ecosystem Dependency Confusion hunting tool for Bug Bounty hunters and security researchers. It crawls targets, discovers dependency manifests automatically, extracts real package names, checks the correct public registry for each ecosystem, and highlights realistic Dependency Confusion risks.</p>
-    <a class="project-link" href="https://github.com/robotshell/konfusio">Check it out</a>
-  </div>
-</div>
-<div class="user-projects">
-  <div class="images-left">
-    <img alt="fileanalyzer" src="{{ "/assets/img/fileanalyzer.jpg" | prepend: site.baseurl }}" />
-  </div>
-  <div class="contents-right">
-    <h3> FileAnalyzer </h3>
-    <p>FileAnalyzer is a sensitive file analysis tool designed for bug bounty hunters and security researchers. It allows downloading documents like PDF, DOCX, XLSX, or PPTX from public or private URLs, extracting their content, and detecting sensitive information using keywords and security regex patterns.</p>
-    <a class="project-link" href="https://github.com/robotshell/FileAnalyzer">Check it out</a>
-  </div>
-</div>
-<div class="user-projects">
-  <div class="images-right">
-    <img alt="magicrecon" style="margin-top: 45px" src="{{ "/assets/img/magicrecon.png" | prepend: site.baseurl }}"/>
-  </div>
-  <div class="contents">
-    <h3> MagicRecon </h3>
-    <p>MagicRecon is a powerful shell script to maximize the recon and data collection process of an objective and finding common vulnerabilities, all this saving the results obtained in an organized way in directories and with various formats.</p>
-    <a class="project-link" href="https://github.com/robotshell/magicRecon">Check it out</a>
-  </div>
-</div>
-
-<div class="user-projects">
-  <div class="images-left">
-    <img alt="robotscraper" src="{{ "/assets/img/cubeSpraying.png" | prepend: site.baseurl }}" />
-  </div>
-  <div class="contents-right">
-    <h3> cubeSpraying </h3>
-    <p>cubeSpraying performs a Password Spraying attack against a Roundcube Webmail application.</p>
-    <a class="project-link" href="https://github.com/robotshell/cubeSpraying">Check it out</a>
-  </div>
-</div>
-<div class="user-projects">
-  <div class="images-right">
-    <img alt="dorkscraper" src="{{ "/assets/img/dorkscraper.png" | prepend: site.baseurl }}" />
-  </div>
-  <div class="contents-right">
-    <h3> DorkScraper </h3>
-    <p>DorkScraper is a simple tool written in Python to extract all the urls that appear when using a Google Dork.</p>
-    <a class="project-link" href="https://github.com/robotshell/dorkSraper">Check it out</a>
-  </div>
-</div>
-<div class="user-projects">
-  <div class="images-left">
-    <img alt="robotscraper" src="{{ "/assets/img/robotscraper.png" | prepend: site.baseurl }}" />
-  </div>
-  <div class="contents-right">
-    <h3> RobotScraper </h3>
-    <p>RobotScraper is a simple tool written in Python to check each of the paths found in the robots.txt file and what HTTP response code they return.</p>
-    <a class="project-link" href="https://github.com/robotshell/robotScraper">Check it out</a>
-  </div>
-</div>
+</section>

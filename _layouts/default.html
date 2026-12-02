@@ -2,25 +2,19 @@
 <html lang="en">
   {% include head.html %}
   <body>
-      {% include header.html %}
-      <section id="about">
-        {% include about.html %}
-      </section>
-      <section id="projects">
-        {% include projects.html %}
-      </section>
-      <section id="conferences">
-        {% include conferences.html %}
-      </section>   
-      <section id="certifications">
-        {% include certifications.html %}
-      </section>
-      <section id="awards">
-        {% include awards.html %}
-      </section>
-      <section id="contributions">
-        {% include contributions.html %}
-      </section>
-        {{ content }}
-      {% include footer.html %}
+    {% include header.html %}
+    <main>
+      {% include hero.html %}
+      {% include about.html %}
+      {% include experience.html %}
+      {% include bugbounty.html %}
+      {% include awards.html %}
+      {% include certifications.html %}
+      {% include projects.html %}
+      {% include talks.html %}
+      {% include research.html %}
+      {{ content }}
+    </main>
+    {% include footer.html %}
   </body>
+</html>
