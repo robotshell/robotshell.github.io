@@ -13,24 +13,24 @@
     - label: Un informático en el lado del mal
       title: "MagicRecon: herramienta para la recolección de datos y la búsqueda de vulnerabilidades en un objetivo"
       url: https://www.elladodelmal.com/2021/06/magicrecon-herramienta-para-la.html
-- group: Nuclei templates & dorks
+- group: Other contributions
   items:
-    - label: Nuclei
+    - label: Nuclei Template
       title: CVE-2022-45269
       url: https://github.com/projectdiscovery/nuclei-templates/blob/a4d812c6894082ce29e8b518494443f5345a2ede/http/cves/2022/CVE-2022-45269.yaml#L5
-    - label: Nuclei
+    - label: Nuclei Template
       title: Nozomi Guardian Login Panel
       url: https://github.com/projectdiscovery/nuclei-templates/blob/e11528b54233b553896ea10df360b89b7423778f/http/exposed-panels/nozomi-panel.yaml#L5
-    - label: Nuclei
+    - label: Nuclei Template
       title: BioTime Web Login Panel
       url: https://github.com/projectdiscovery/nuclei-templates/blob/e11528b54233b553896ea10df360b89b7423778f/http/exposed-panels/biotime-panel.yaml#L5
-    - label: Nuclei
+    - label: Nuclei Template
       title: Avigilon Login Panel
       url: https://github.com/projectdiscovery/nuclei-templates/blob/e11528b54233b553896ea10df360b89b7423778f/http/exposed-panels/avigilon-panel.yaml#L5
-    - label: Nuclei
+    - label: Nuclei Template
       title: Davantis Video Analytics Panel
       url: https://github.com/projectdiscovery/nuclei-templates/blob/e11528b54233b553896ea10df360b89b7423778f/http/exposed-panels/davantis-panel.yaml#L5
-    - label: Nuclei
+    - label: Nuclei Template
       title: Mobotix — Default Login
       url: https://github.com/projectdiscovery/nuclei-templates/blob/e11528b54233b553896ea10df360b89b7423778f/http/default-logins/mobotix/mobotix-default-login.yaml#L5
     - label: GHDB-ID 7003
