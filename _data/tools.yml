@@ -2,7 +2,7 @@
   image: konfusio.png
   url: https://github.com/robotshell/konfusio
   tags: [Supply chain, Bug Bounty]
-  description: Multi-ecosystem Dependency Confusion hunting tool. Crawls targets, discovers dependency manifests, extracts real package names and checks the right public registry for each ecosystem to highlight realistic Dependency Confusion risks.
+  description: Konfusio is a multi-ecosystem Dependency Confusion detection tool designed for serious Bug Bounty hunters and security researchers.
 - name: FileAnalyzer
   image: fileanalyzer.jpg
   url: https://github.com/robotshell/FileAnalyzer
