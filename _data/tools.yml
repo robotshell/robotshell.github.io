@@ -12,19 +12,19 @@
   image: magicrecon.png
   url: https://github.com/robotshell/magicRecon
   tags: [Recon, Automation]
-  description: Shell script that maximizes the recon and data collection process against a target, finds common vulnerabilities and stores results in an organized way in several formats.
+  description: MagicRecon is a recon and vulnerability scanning orchestrator for Bug Bounty hunters and penetration testers.
 - name: cubeSpraying
   image: cubeSpraying.png
   url: https://github.com/robotshell/cubeSpraying
   tags: [Password spraying]
-  description: Performs password spraying attacks against Roundcube Webmail deployments.
+  description: cubeSpraying is a password spraying tool for Roundcube Webmail, built for Bug Bounty hunters and penetration testers.
 - name: DorkScraper
   image: dorkscraper.png
   url: https://github.com/robotshell/dorkSraper
   tags: [OSINT, Python]
-  description: Python tool that extracts every URL returned by a Google Dork.
+  description: dorkScraper is a dork-driven URL collector built for recon in Bug Bounty and penetration testing engagements.
 - name: RobotScraper
   image: robotscraper.png
   url: https://github.com/robotshell/robotScraper
   tags: [Recon, Python]
-  description: Python tool that checks every path listed in robots.txt and reports the HTTP status code each one returns.
+  description: robotScraper is a robots.txt and sitemap recon tool built for Bug Bounty hunters and penetration testers.
