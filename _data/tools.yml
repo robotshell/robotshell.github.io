@@ -4,7 +4,7 @@
   tags: [Supply chain, Bug Bounty]
   description: Konfusio is a multi-ecosystem Dependency Confusion detection tool designed for serious Bug Bounty hunters and security researchers.
 - name: FileAnalyzer
-  image: fileanalyzer.jpg
+  image: fileanalyzer.png
   url: https://github.com/robotshell/FileAnalyzer
   tags: [Recon, Data leaks]
   description: Downloads PDF, DOCX, XLSX or PPTX documents from public or private URLs, extracts their content and detects sensitive information with keywords and security regex patterns.
